@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>HAAVK Relink 2.0 — 信息予你无限 | 哈夫克神经脑机发布页</title>
+  <meta name="description" content="哈夫克集团新一代神经脑机接口 Relink 2.0 概念发布页。1024通道深脑直连、0.3ms超低延迟、实时 3D 交互检视与精密分层拆解体验。" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://haavk-relink.netlify.app/" />
+  <meta property="og:title" content="HAAVK Relink 2.0 — 信息予你无限" />
+  <meta property="og:description" content="哈夫克新一代神经脑机概念发布页 · 实时 3D 交互检视与精密分层拆解体验。" />
+  <meta property="og:image" content="https://haavk-relink.netlify.app/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HAAVK Relink 2.0 — 信息予你无限" />
+  <meta name="twitter:description" content="哈夫克新一代神经脑机概念发布页 · 实时 3D 交互检视与精密分层拆解体验。" />
+  <meta name="twitter:image" content="https://haavk-relink.netlify.app/assets/og-cover.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reusable Official HAAVK Logo Symbols -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-defs" aria-hidden="true">
+    <defs>
+      <!-- Official HAAVK Diamond-Slash Emblem traced from reference -->
+      <symbol id="haavk-emblem" viewBox="0 0 100 112">
+        <path fill="currentColor" d="M8 56 L34 30 L34 76 L43 67 L43 6 L57 20 L57 59 L34 82 Z" />
+        <path fill="currentColor" d="M66 30 L92 56 L66 82 L66 63 L57 72 L57 98 L50 105 L43 98 L43 80 L66 57 Z" />
+      </symbol>
+      <!-- Official HAAVK Geometric Wordmark -->
+      <symbol id="haavk-wordmark" viewBox="0 0 186 28">
+        <!-- H -->
+        <path fill="currentColor" d="M0 1 H8.5 V27 H0 Z M15 1 H23.5 V27 H15 V17.5 L10.5 17.5 L15 9.5 Z" />
+        <!-- A -->
+        <path fill="currentColor" d="M44.5 1 L59 27 H49.5 L44.5 17.8 L39.5 27 H30 Z" />
+        <!-- A -->
+        <path fill="currentColor" d="M79 1 L93.5 27 H84 L79 17.8 L74 27 H64.5 Z" />
+        <!-- V -->
+        <path fill="currentColor" d="M97 1 H106.5 L112.5 12.2 L118.5 1 H128 L112.5 27 Z" />
+        <!-- K -->
+        <path fill="currentColor" d="M135 1 H143.5 V27 H135 Z M158.5 1 H169.5 L157.5 14 L169.5 27 H158.5 L146.8 14 Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Sticky Translucent Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="HAAVK Relink 2.0 首页">
+        <svg class="brand-emblem" viewBox="0 0 100 112" aria-hidden="true">
+          <use href="#haavk-emblem"></use>
+        </svg>
+        <svg class="brand-wordmark" viewBox="0 0 186 28" aria-label="HAAVK">
+          <use href="#haavk-wordmark"></use>
+        </svg>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-product">Relink 2.0</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#hero" class="nav-link is-active" data-section="hero">概览</a>
+        <a href="#features" class="nav-link" data-section="features">卖点</a>
+        <a href="#specs" class="nav-link" data-section="specs">参数</a>
+        <a href="#buy" class="nav-link" data-section="buy">购买</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#buy" class="btn-nav-buy">立即选购</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="打开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <a href="#hero" class="mobile-nav-link">首屏概览</a>
+        <a href="#features" class="mobile-nav-link">核心卖点</a>
+        <a href="#specs" class="mobile-nav-link">技术参数</a>
+        <a href="#buy" class="mobile-nav-link">定制与购买</a>
+        <a href="#buy" class="btn btn-primary mobile-nav-cta">立即预订 Relink 2.0</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         SECTION 1: 首屏 (HERO)
+    ============================================================ -->
+    <section id="hero" class="section-hero">
+      <!-- Subtle Architectural Diagonal Geometry (inspired by Haavk Relink official site) -->
+      <div class="hero-geo-bg" aria-hidden="true">
+        <div class="geo-plane geo-plane-1"></div>
+        <div class="geo-plane geo-plane-2"></div>
+        <svg class="geo-watermark" viewBox="0 0 100 112">
+          <use href="#haavk-emblem"></use>
+        </svg>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-copy">
+          <div class="eyebrow reveal" style="--reveal-delay: 0ms">
+            <span class="eyebrow-dot"></span>
+            <span>HAAVK NEURAL TECHNOLOGIES · 全新发布</span>
+          </div>
+
+          <h1 class="hero-title reveal" style="--reveal-delay: 90ms">
+            <span class="hero-product-lockup">
+              <span class="relink-word">RELINK</span>
+              <span class="relink-ver">2.0</span>
+            </span>
+            <span class="hero-slogan">
+              <span class="slogan-clause">信息予你无限，</span><span class="slogan-clause">思维重塑未来。</span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle reveal" style="--reveal-delay: 180ms">
+            哈夫克新一代无创与微创双模神经脑机接口。以微米级生物钛瓷工艺，将意识直连数字世界，唤醒超越感官极限的从容体验。
+          </p>
+
+          <div class="hero-cta-group reveal" style="--reveal-delay: 260ms">
+            <a href="#buy" class="btn btn-primary btn-lg btn-glow">
+              <span>立即选购</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#features" class="btn btn-ghost btn-lg">进一步了解</a>
+          </div>
+
+          <p class="hero-price-note reveal" style="--reveal-delay: 320ms">
+            <span>RMB 24,999 起</span>
+            <span class="note-sep" aria-hidden="true">·</span>
+            <span>享 24 期免息分期</span>
+            <span class="note-sep" aria-hidden="true">·</span>
+            <span>支持无创试戴体验</span>
+          </p>
+        </div>
+
+        <figure class="hero-stage reveal" style="--reveal-delay: 360ms">
+          <div class="hero-halo" aria-hidden="true"></div>
+          <div class="hero-visual-frame hero-device-stage" id="heroVisualFrame" data-hero-mode="3d">
+            <div class="stage-diag-band" aria-hidden="true"></div>
+            <div class="stage-ring stage-ring-outer" aria-hidden="true"></div>
+            <div class="stage-ring stage-ring-inner" aria-hidden="true"></div>
+
+            <!-- Top toolbar: 3D Assembled / Exploded View + Material Finishes & Reset -->
+            <div class="hero-stage-toolbar">
+              <div class="hero-mode-switch" role="tablist" aria-label="3D 脑机形态切换">
+                <button type="button" class="view-pill is-active" data-hero-bci-view="assembled" aria-selected="true">3D 整机</button>
+                <button type="button" class="view-pill" data-hero-bci-view="exploded" aria-selected="false">3D 拆解</button>
+              </div>
+
+              <div class="hero-3d-controls" aria-label="3D 脑机材质与视角控制">
+                <div class="hero-3d-swatches" role="group" aria-label="脑机质感配色">
+                  <button type="button" class="mini-swatch mini-swatch-cerulean is-active" data-hero3d-finish="cerulean" title="冰蓝银钛" aria-label="冰蓝银钛" aria-pressed="true"></button>
+                  <button type="button" class="mini-swatch mini-swatch-glacier" data-hero3d-finish="medical" title="医疗典藏白" aria-label="医疗典藏白" aria-pressed="false"></button>
+                  <button type="button" class="mini-swatch mini-swatch-titanium" data-hero3d-finish="titanium" title="深空暗钛" aria-label="深空暗钛" aria-pressed="false"></button>
+                </div>
+                <button type="button" class="hero-3d-reset" id="hero3dReset" title="重置默认视角">重置视角</button>
+              </div>
+            </div>
+
+            <!-- Interactive Three.js 3D Relink 2.0 Brain-Computer Interface -->
+            <div class="hero-3d-wrap" id="hero3dCanvasWrap"></div>
+            <div class="hero-3d-hint" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="M2.5 8A5.5 5.5 0 0 1 12.6 5M13.5 8A5.5 5.5 0 0 1 3.4 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M12.8 2.6V5.2H10.2M3.2 13.4V10.8H5.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>按住鼠标拖动 360° 翻转检视</span>
+            </div>
+          </div>
+          <figcaption class="hero-caption">
+            <span id="heroCaptionText">Relink 2.0 3D 神经脑机 · Three.js 实时棚拍光影 · 鼠标可 360° 翻转检视正反细节</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <a href="#features" class="scroll-cue" aria-label="向下滚动查看核心卖点">
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: 卖点 (FEATURES)
+    ============================================================ -->
+    <section id="features" class="section-features">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">核心卖点 · BREAKTHROUGH</p>
+          <h2 class="section-title">四大突破。<br />让科技隐于无形。</h2>
+          <p class="section-lead">
+            从医疗康复的 Relink 1.0 跃迁至面向每个人的 Relink 2.0，我们重构了神经编解码架构、生物封装材质与端侧安全加密，只为让每一次意念触达都如呼吸般自然。
+          </p>
+        </header>
+
+        <!-- Interactive Exploded Hardware Showcase -->
+        <div class="exploded-showcase reveal">
+          <div class="exploded-visual exploded-hardware-stage">
+            <div class="exploded-diag-bg" aria-hidden="true"></div>
+            <div class="exploded-gen-switch" role="tablist" aria-label="代际结构切换">
+              <button type="button" class="gen-pill is-active" data-exploded-gen="r2" aria-selected="true">Relink 2.0</button>
+              <button type="button" class="gen-pill" data-exploded-gen="r1" aria-selected="false">Relink 1.0 医疗版</button>
+            </div>
+            <img
+              src="assets/relink2-exploded.png"
+              alt="HAAVK Relink 2.0 官方六层精密结构爆炸视图"
+              class="exploded-hardware-img"
+              id="explodedHardwareImg"
+              loading="lazy"
+            />
+            <div class="exploded-badge">
+              <svg viewBox="0 0 100 112" width="14" height="16" aria-hidden="true">
+                <use href="#haavk-emblem"></use>
+              </svg>
+              <span id="explodedBadgeText">Relink 2.0 六层精密生物封装</span>
+            </div>
+          </div>
+
+          <div class="exploded-panel">
+            <div class="exploded-panel-head">
+              <span class="panel-tag">结构解析 · EXPLODED ARCHITECTURE</span>
+              <h3>3.6 毫米纤薄机身，凝聚微米级工程奇迹。</h3>
+            </div>
+
+            <div class="layer-tabs" role="tablist" aria-label="硬件层级解析">
+              <button class="layer-tab is-active" type="button" role="tab" aria-selected="true" data-layer="0">
+                <span class="layer-num">01</span>
+                <span class="layer-name">三瓣冰蓝护环与银钛外甲</span>
+              </button>
+              <button class="layer-tab" type="button" role="tab" aria-selected="false" data-layer="1">
+                <span class="layer-num">02</span>
+                <span class="layer-name">阳极暗钛固定环与 R 核心仓</span>
+              </button>
+              <button class="layer-tab" type="button" role="tab" aria-selected="false" data-layer="2">
+                <span class="layer-num">03</span>
+                <span class="layer-name">H-Core N2 神经芯片主板</span>
+              </button>
+              <button class="layer-tab" type="button" role="tab" aria-selected="false" data-layer="3">
+                <span class="layer-num">04</span>
+                <span class="layer-name">高密柔性排线与磁吸底座</span>
+              </button>
+            </div>
+
+            <div class="layer-detail" id="layerDetail" aria-live="polite">
+              <div class="layer-metric" id="layerMetric">IP69K 生物体液级全密封 · 三瓣锁定结构</div>
+              <p class="layer-desc" id="layerDesc">
+                标志性冰蓝半透生物瓷外环搭配三片拉丝银钛分段护甲与 Y 型减震沟槽，居中镶嵌 R 神经状态核心，兼顾亲肤零致敏与极端环境抗冲击防护。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Four Core Patents Bento Grid -->
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal" style="--reveal-delay: 0ms">
+            <div class="bento-top">
+              <span class="patent-tag">深脑 · DeepBrain™</span>
+              <div class="bento-stat">
+                <span class="stat-value count-up" data-count-to="0.3" data-count-decimals="1">0.0</span>
+                <span class="stat-unit">ms</span>
+              </div>
+            </div>
+            <h3 class="bento-title">1024 通道同步神经解码，念起即达。</h3>
+            <p class="bento-desc">
+              全新 H-Core N2 神经协处理器配合自适应脉冲滤波算法，可在 0.3 毫秒内精准解析运动意图、文字构思与空间指令，彻底告别延迟割裂感。
+            </p>
+            <div class="signal-visualizer" aria-hidden="true">
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+              <span class="sig-bar"></span><span class="sig-bar"></span><span class="sig-bar"></span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal" style="--reveal-delay: 120ms">
+            <div class="bento-top">
+              <span class="patent-tag">超感 · HyperSense™</span>
+              <div class="bento-stat">
+                <span class="stat-value count-up" data-count-to="4" data-count-decimals="0" data-count-suffix="×">0×</span>
+                <span class="stat-unit">感知动态范围</span>
+              </div>
+            </div>
+            <h3 class="bento-title">全维度感官延展，听见未闻之境。</h3>
+            <p class="bento-desc">
+              智能调节听觉频谱与环境声场分离，实时过滤嘈杂背景噪音；支持微光视觉信号辅助增强与专注力节律引导。
+            </p>
+          </article>
+
+          <article class="bento-card reveal" style="--reveal-delay: 200ms">
+            <div class="bento-top">
+              <span class="patent-tag">彩虹桥 · Rainbow Bridge™</span>
+              <div class="bento-stat">
+                <span class="stat-value count-up" data-count-to="72" data-count-decimals="0">0</span>
+                <span class="stat-unit">小时续航</span>
+              </div>
+            </div>
+            <h3 class="bento-title">无创贴合或微创定制，全天候无感随行。</h3>
+            <p class="bento-desc">
+              提供零手术磁吸贴合版与临床微创定制版双方案。搭配纳米校准仓，透皮磁感闪充 15 分钟即可补充整日能量。
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide bento-blue reveal" style="--reveal-delay: 300ms">
+            <div class="bento-top">
+              <span class="patent-tag patent-tag-light">深瞳 · DeepPupil™</span>
+              <div class="bento-stat">
+                <span class="stat-value count-up" data-count-to="100" data-count-decimals="0" data-count-suffix="%">0%</span>
+                <span class="stat-unit">本地端侧加密</span>
+              </div>
+            </div>
+            <h3 class="bento-title">你的思维，只属于你。</h3>
+            <p class="bento-desc">
+              内置独立物理隔离的 DeepPupil 安全飞地芯片。所有原始神经脉冲仅在本地完成端侧解码与量子抗性加密，无权上传、不可窥探，并支持意念级瞬时物理断开。
+            </p>
+          </article>
+        </div>
+
+        <!-- Subtle Brand Manifesto Quote -->
+        <blockquote class="manifesto-quote reveal">
+          <svg class="quote-emblem" viewBox="0 0 100 112" aria-hidden="true">
+            <use href="#haavk-emblem"></use>
+          </svg>
+          <p>“突破桎梏，赋予科技温度，重塑人类与世界的连接方式。”</p>
+          <cite>HAAVK Relink 神经科学研究院</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: 参数 (SPECIFICATIONS)
+    ============================================================ -->
+    <section id="specs" class="section-specs">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">技术规格 · TECHNICAL SPECS</p>
+          <h2 class="section-title">精密于毫厘，<br />强悍于无形。</h2>
+          <p class="section-lead">
+            <span class="clause-inline">每一项参数都历经哈夫克医疗级严苛验证。</span><span class="clause-inline">选择版本，一览底层硬核规格。</span>
+          </p>
+        </header>
+
+        <!-- Edition Switcher -->
+        <div class="spec-switcher-wrap reveal">
+          <div class="segmented-control" role="tablist" aria-label="产品版本切换">
+            <button class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-spec-edition="standard">
+              Relink 2.0
+            </button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-spec-edition="pro">
+              2.0 Pro
+            </button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-spec-edition="compare">
+              双版本对比
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Numbers Strip -->
+        <div class="metrics-strip" id="metricsStrip">
+          <div class="metric-item reveal" style="--reveal-delay: 0ms">
+            <div class="metric-num" data-metric="channels">1,024</div>
+            <div class="metric-label">独立神经通道</div>
+          </div>
+          <div class="metric-item reveal" style="--reveal-delay: 90ms">
+            <div class="metric-num" data-metric="latency">0.3 ms</div>
+            <div class="metric-label">脉冲解码延迟</div>
+          </div>
+          <div class="metric-item reveal" style="--reveal-delay: 180ms">
+            <div class="metric-num" data-metric="weight">4.2 g</div>
+            <div class="metric-label">医用钛瓷机身</div>
+          </div>
+          <div class="metric-item reveal" style="--reveal-delay: 270ms">
+            <div class="metric-num" data-metric="battery">72 h</div>
+            <div class="metric-label">连续监测续航</div>
+          </div>
+        </div>
+
+        <!-- Single Edition Specification Matrix -->
+        <div class="spec-sheet" id="specSingleView">
+          <div class="spec-row reveal" style="--reveal-delay: 0ms">
+            <div class="spec-cat">核心算力与芯片</div>
+            <div class="spec-val" data-spec="chip">
+              <strong>H-Core N2 神经协处理器</strong>
+              <span>2nm 超低功耗生物制程 · 48 TOPS 端侧神经解码算力 · 实时自适应降噪引擎</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 60ms">
+            <div class="spec-cat">传感通道与采样率</div>
+            <div class="spec-val" data-spec="sensor">
+              <strong>1,024 独立高精度通道 · 24 kHz 采样</strong>
+              <span>微伏级神经电信号捕捉 · 覆盖运动皮层、听觉与认知交互区域</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 110ms">
+            <div class="spec-cat">尺寸、重量与材质</div>
+            <div class="spec-val" data-spec="body">
+              <strong>直径 22.8 mm × 厚度 3.6 mm · 4.2 g</strong>
+              <span>氧化锆纳米生物陶瓷外壳 · 五级医用钛合金精密边框 · ISO 10993 生物相容认证</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 160ms">
+            <div class="spec-cat">连接与生态协议</div>
+            <div class="spec-val" data-spec="connectivity">
+              <strong>Skynet Link 6.0 加密直连 · 蓝牙 6.0 LE · UWB 超宽带</strong>
+              <span>无缝兼容手机、桌面工作站、空间计算设备与哈夫克全生态外设</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 210ms">
+            <div class="spec-cat">电池与充电方式</div>
+            <div class="spec-val" data-spec="power">
+              <strong>72 小时连续工作 · 无创透皮磁感应无线快充</strong>
+              <span>充电 15 分钟即可续航 24 小时 · 附赠纳米无菌校准充能仓</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 260ms">
+            <div class="spec-cat">安全与防护等级</div>
+            <div class="spec-val" data-spec="security">
+              <strong>DeepPupil™ 独立安全飞地 · IP69K 级全密封</strong>
+              <span>硬件级端侧神经加密 · 意念/磁吸双模物理断联开关 · 防磁抗辐射屏蔽</span>
+            </div>
+          </div>
+          <div class="spec-row reveal" style="--reveal-delay: 310ms">
+            <div class="spec-cat">包装清单</div>
+            <div class="spec-val" data-spec="box">
+              <strong>开箱即享全套精密配件</strong>
+              <span>Relink 2.0 主机 ×1 · 无菌校准充能仓 ×1 · 磁吸贴合套件 ×3 · 编织快充线 ×1 · 哈夫克临床校准卡</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dual Edition Comparison View -->
+        <div class="compare-view is-hidden" id="specCompareView">
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">核心指标</th>
+                  <th scope="col">标准版</th>
+                  <th scope="col" class="col-pro">2.0 Pro</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>神经处理器</td>
+                  <td>H-Core N2 (48 TOPS)</td>
+                  <td class="col-pro"><strong>H-Core N2 Ultra (96 TOPS)</strong></td>
+                </tr>
+                <tr>
+                  <td>神经通道</td>
+                  <td>1,024 通道</td>
+                  <td class="col-pro"><strong>2,048 通道双阵列</strong></td>
+                </tr>
+                <tr>
+                  <td>响应延迟</td>
+                  <td>0.3 ms</td>
+                  <td class="col-pro"><strong>0.15 ms 超感直连</strong></td>
+                </tr>
+                <tr>
+                  <td>机身材质</td>
+                  <td>氧化锆生物瓷 + 五级钛合金</td>
+                  <td class="col-pro"><strong>蓝宝石微晶陶瓷 + 航空级锻造钛</strong></td>
+                </tr>
+                <tr>
+                  <td>机身重量</td>
+                  <td>4.2 g</td>
+                  <td class="col-pro"><strong>3.9 g</strong></td>
+                </tr>
+                <tr>
+                  <td>典型续航</td>
+                  <td>72 小时</td>
+                  <td class="col-pro"><strong>96 小时（含睡眠节能核）</strong></td>
+                </tr>
+                <tr>
+                  <td>深瞳视觉增强协议</td>
+                  <td>标准光学同步</td>
+                  <td class="col-pro"><strong>Pro 级微光与动态帧率增强</strong></td>
+                </tr>
+                <tr>
+                  <td>参考起售价</td>
+                  <td>RMB 24,999</td>
+                  <td class="col-pro"><strong>RMB 36,999</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: 购买 (PURCHASE CONFIGURATOR)
+    ============================================================ -->
+    <section id="buy" class="section-buy">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">立即定制 · ORDER YOUR RELINK</p>
+          <h2 class="section-title">选购 Relink 2.0。<br />定制你的专属连接。</h2>
+        </header>
+
+        <div class="buy-layout">
+          <!-- Left: Sticky Visual Showcase -->
+          <div class="buy-preview-col reveal">
+            <div class="buy-preview-card">
+              <div class="preview-header">
+                <div class="preview-brand-chip">
+                  <svg viewBox="0 0 100 112" width="14" height="16" aria-hidden="true">
+                    <use href="#haavk-emblem"></use>
+                  </svg>
+                  <span id="previewEditionLabel">Relink 2.0 标准版</span>
+                </div>
+                <span class="preview-finish-pill" id="previewFinishBadge">
+                  <span class="finish-dot finish-dot-cerulean" id="previewFinishDot"></span>
+                  <span id="previewFinishLabel">冰蓝银钛</span>
+                </span>
+              </div>
+
+              <div class="preview-image-stage preview-hardware-stage" id="previewStage" data-finish="cerulean" data-view="unit">
+                <div class="preview-diag-bg" aria-hidden="true"></div>
+                <div class="assembly-pulse-ring" id="assemblyPulseRing" aria-hidden="true"></div>
+                <!-- Multi-layer physical explode / merge assembly rig -->
+                <div class="assembly-rig" id="assemblyRig" role="img" aria-label="HAAVK Relink 2.0 冰蓝银钛官方脑机交互拆装预览">
+                  <img src="assets/layers/r2-layer5.png" alt="" class="assembly-layer layer-5" data-layer-slot="5" />
+                  <img src="assets/layers/r1-layer6.png" alt="" class="assembly-layer layer-6 is-layer-unused" data-layer-slot="6" />
+                  <img src="assets/layers/r2-layer4.png" alt="" class="assembly-layer layer-4" data-layer-slot="4" />
+                  <img src="assets/layers/r2-layer3.png" alt="" class="assembly-layer layer-3" data-layer-slot="3" />
+                  <img src="assets/layers/r2-layer2.png" alt="" class="assembly-layer layer-2" data-layer-slot="2" />
+                  <img src="assets/layers/r2-layer1.png" alt="" class="assembly-layer layer-1" data-layer-slot="1" />
+                </div>
+                <div class="preview-view-switch" role="tablist" aria-label="产品视图切换">
+                  <button type="button" class="view-pill is-active" data-preview-view="unit" aria-selected="true">整机外观</button>
+                  <button type="button" class="view-pill" data-preview-view="exploded" aria-selected="false">内部拆解</button>
+                </div>
+                <div class="preview-ring-glow" aria-hidden="true"></div>
+              </div>
+
+              <div class="preview-highlights">
+                <div class="preview-hl-item">
+                  <span class="hl-title">免费专属临床校准</span>
+                  <span class="hl-sub">全国哈夫克体验中心预约即享</span>
+                </div>
+                <div class="preview-hl-item">
+                  <span class="hl-title">24 期 0 利率分期</span>
+                  <span class="hl-sub">支持顺丰无菌冷链免费配送</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Step-by-Step Configurator -->
+          <div class="buy-config-col">
+            <!-- Step 1: Model -->
+            <div class="config-group reveal" style="--reveal-delay: 0ms">
+              <h3 class="config-step-title">
+                <span class="step-num">01</span>
+                选择型号。<span class="step-hint">哪一款更契合你的需求？</span>
+              </h3>
+              <div class="option-stack">
+                <button
+                  type="button"
+                  class="option-card is-selected"
+                  data-group="model"
+                  data-value="standard"
+                  data-price="24999"
+                  data-label="Relink 2.0 标准版"
+                >
+                  <div class="option-main">
+                    <div class="option-name">Relink 2.0 标准版</div>
+                    <div class="option-meta">1024 通道 · H-Core N2 · 72 小时续航</div>
+                  </div>
+                  <div class="option-price">RMB 24,999</div>
+                </button>
+
+                <button
+                  type="button"
+                  class="option-card"
+                  data-group="model"
+                  data-value="pro"
+                  data-price="36999"
+                  data-label="Relink 2.0 Pro"
+                >
+                  <div class="option-main">
+                    <div class="option-name">
+                      Relink 2.0 Pro
+                      <span class="tag-pro">旗舰</span>
+                    </div>
+                    <div class="option-meta">2048 通道 · H-Core N2 Ultra · 0.15ms · 锻造钛瓷</div>
+                  </div>
+                  <div class="option-price">RMB 36,999</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Finish -->
+            <div class="config-group reveal" style="--reveal-delay: 90ms">
+              <h3 class="config-step-title">
+                <span class="step-num">02</span>
+                选择外观。<span class="step-hint" id="finishHint">冰蓝银钛</span>
+              </h3>
+              <div class="finish-grid">
+                <button
+                  type="button"
+                  class="finish-card is-selected"
+                  data-group="finish"
+                  data-value="cerulean"
+                  data-label="冰蓝银钛"
+                >
+                  <span class="swatch swatch-cerulean"></span>
+                  <span class="finish-title">冰蓝银钛</span>
+                  <span class="finish-en">Relink 2.0 标志色</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="finish-card"
+                  data-group="finish"
+                  data-value="white"
+                  data-label="医疗典藏白"
+                >
+                  <span class="swatch swatch-white"></span>
+                  <span class="finish-title">医疗典藏白</span>
+                  <span class="finish-en">致敬 Relink 1.0</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="finish-card"
+                  data-group="finish"
+                  data-value="titanium"
+                  data-label="深空暗钛"
+                >
+                  <span class="swatch swatch-titanium"></span>
+                  <span class="finish-title">深空暗钛</span>
+                  <span class="finish-en">Obsidian Titanium</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Deployment Mode -->
+            <div class="config-group reveal" style="--reveal-delay: 140ms">
+              <h3 class="config-step-title">
+                <span class="step-num">03</span>
+                选择适配方式。<span class="step-hint">双模架构，随心切换。</span>
+              </h3>
+              <div class="option-stack">
+                <button
+                  type="button"
+                  class="option-card is-selected"
+                  data-group="mode"
+                  data-value="noninvasive"
+                  data-price="0"
+                  data-label="无创磁吸贴合版"
+                >
+                  <div class="option-main">
+                    <div class="option-name">无创磁吸贴合版</div>
+                    <div class="option-meta">零手术、即戴即用，标配三组医用亲肤磁吸凝胶贴片</div>
+                  </div>
+                  <div class="option-price">已包含</div>
+                </button>
+
+                <button
+                  type="button"
+                  class="option-card"
+                  data-group="mode"
+                  data-value="clinical"
+                  data-price="4800"
+                  data-label="临床微创定制服务"
+                >
+                  <div class="option-main">
+                    <div class="option-name">哈夫克临床中心微创定制</div>
+                    <div class="option-meta">含全脑神经图谱测绘、微创无痛植入手术与终身参数追踪</div>
+                  </div>
+                  <div class="option-price">+ RMB 4,800</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 4: HaavkCare+ -->
+            <div class="config-group reveal" style="--reveal-delay: 190ms">
+              <h3 class="config-step-title">
+                <span class="step-num">04</span>
+                HaavkCare+ 守护计划。<span class="step-hint">全方位保障神经连接体验。</span>
+              </h3>
+              <div class="option-stack">
+                <button
+                  type="button"
+                  class="option-card is-selected"
+                  data-group="care"
+                  data-value="standard-care"
+                  data-price="0"
+                  data-label="标准一年临床质保"
+                >
+                  <div class="option-main">
+                    <div class="option-name">标准一年临床质保</div>
+                    <div class="option-meta">含一年硬件质保与在线神经固件升级</div>
+                  </div>
+                  <div class="option-price">免费</div>
+                </button>
+
+                <button
+                  type="button"
+                  class="option-card"
+                  data-group="care"
+                  data-value="care-plus"
+                  data-price="2999"
+                  data-label="HaavkCare+ 三年尊享计划"
+                >
+                  <div class="option-main">
+                    <div class="option-name">HaavkCare+ 三年尊享计划</div>
+                    <div class="option-meta">3 年意外焕新保障 · 专属神经医师 7×24 远程校准 · 优先体验新协议</div>
+                  </div>
+                  <div class="option-price">+ RMB 2,999</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Summary & Checkout Card -->
+            <div class="summary-box reveal" style="--reveal-delay: 240ms">
+              <div class="summary-config-line" id="summaryConfigText">
+                Relink 2.0 标准版 · 冰蓝银钛 · 无创磁吸贴合版 · 标准一年临床质保
+              </div>
+              <div class="summary-price-row">
+                <div>
+                  <div class="summary-total-line">
+                    <div class="summary-total" id="summaryTotal">RMB 24,999</div>
+                    <span class="price-delta" id="summaryDelta" aria-live="polite"></span>
+                  </div>
+                  <div class="summary-monthly" id="summaryMonthly">或 RMB 1,042/月起（24 期 0 利率）</div>
+                </div>
+                <button type="button" class="btn btn-primary btn-lg btn-checkout btn-glow" id="openOrderModal">
+                  立即预订
+                </button>
+              </div>
+              <div class="summary-delivery">
+                <span>预计发货时间：3–5 个工作日</span>
+                <span class="delivery-sep" aria-hidden="true">·</span>
+                <span>14 天无忧临床适配退换</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Apple-Style Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-emblem" viewBox="0 0 100 112" aria-hidden="true">
+            <use href="#haavk-emblem"></use>
+          </svg>
+          <svg class="footer-wordmark" viewBox="0 0 186 28" aria-label="HAAVK">
+            <use href="#haavk-wordmark"></use>
+          </svg>
+        </div>
+        <p class="footer-tagline">信息予你无限 · RELINK 重塑未来</p>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-notes">
+        <p>1. 续航数据由哈夫克神经科学实验室于标准典型监测负载下测得，实际表现因佩戴模式、信号强度与协议开启状态而异。</p>
+        <p>2. 0.3ms 与 0.15ms 延迟指 H-Core N2 / N2 Ultra 芯片端侧神经脉冲采样至协议输出的内部处理延迟。</p>
+        <p>3. 本页面为虚构科幻概念产品展示页（灵感源自哈夫克 Relink 世界观），所有产品参数、价格与预订流程均为交互演示，不构成真实医疗器械销售或交易。</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-copy">
+          <span>© 2026 HAAVK Dynamics Neural Division.</span>
+          <span class="footer-copy-note">虚构概念发布演示页</span>
+        </span>
+        <div class="footer-links">
+          <a href="#hero">返回顶部</a>
+          <a href="#features">技术白皮书</a>
+          <a href="#specs">临床规格</a>
+          <a href="#buy">预约体验</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeOrderModal" aria-label="关闭窗口">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <!-- Form State -->
+      <div id="modalFormState">
+        <div class="modal-header">
+          <div class="modal-logo-row">
+            <svg viewBox="0 0 100 112" width="22" height="25" aria-hidden="true">
+              <use href="#haavk-emblem"></use>
+            </svg>
+            <span>HAAVK OFFICIAL RESERVATION</span>
+          </div>
+          <h3 id="modalTitle">确认你的 Relink 2.0 预订</h3>
+          <p class="modal-sub" id="modalConfigSummary"></p>
+        </div>
+
+        <form class="order-form" id="orderForm">
+          <div class="form-field">
+            <label for="customerName">称呼 / 代号</label>
+            <input type="text" id="customerName" name="name" placeholder="例如：陈先生 / 特勤干员" required />
+          </div>
+
+          <div class="form-field">
+            <label for="customerContact">联系手机号或邮箱</label>
+            <input type="text" id="customerContact" name="contact" placeholder="用于接收概念预订通行证" required />
+          </div>
+
+          <div class="form-field">
+            <label for="experienceCenter">选择校准与体验中心</label>
+            <select id="experienceCenter" name="center">
+              <option value="哈夫克上海外滩神经美学旗舰中心">哈夫克上海外滩神经美学旗舰中心</option>
+              <option value="哈夫克巴克什医学与康复中心">哈夫克巴克什医学与康复中心</option>
+              <option value="哈夫克航天基地研发体验馆">哈夫克航天基地研发体验馆</option>
+              <option value="线上直邮 · 家庭无创自适应套件">线上直邮 · 家庭无创自适应套件</option>
+            </select>
+          </div>
+
+          <div class="modal-price-strip">
+            <span>预计总计</span>
+            <strong id="modalTotalPrice">RMB 24,999</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg modal-submit">生成专属预订通行证</button>
+          <p class="modal-disclaimer">概念演示页面，不会产生真实扣款或收集您的隐私信息。</p>
+        </form>
+      </div>
+
+      <!-- Success Pass State -->
+      <div id="modalSuccessState" class="is-hidden">
+        <div class="pass-card">
+          <div class="pass-top">
+            <div class="pass-brand">
+              <svg viewBox="0 0 100 112" width="24" height="27" aria-hidden="true">
+                <use href="#haavk-emblem"></use>
+              </svg>
+              <span>HAAVK RELINK PASS</span>
+            </div>
+            <span class="pass-status">已登记 · RESERVED</span>
+          </div>
+          <div class="pass-code" id="passCode">HAAVK-RLK-2026-8842</div>
+          <div class="pass-details">
+            <div><span>预订人</span><strong id="passName">—</strong></div>
+            <div><span>定制方案</span><strong id="passSpec">—</strong></div>
+            <div><span>体验中心</span><strong id="passCenter">—</strong></div>
+            <div><span>预估总额</span><strong id="passPrice">—</strong></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg modal-submit" id="doneOrderBtn">完成并返回</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="hero-3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
